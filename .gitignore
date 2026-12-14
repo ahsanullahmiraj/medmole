@@ -1,0 +1,24 @@
+# Datasets and the arrays built from them (42 GB, see "Data" in the README)
+/data/
+
+# Checkpoints: only the four files the demo needs are in the repo
+/checkpoints/*
+!/checkpoints/09.2_model_mole_e4_r8_routeimage_b0_s0.pt
+!/checkpoints/09.2_last_mole_e4_r8_routeimage_b0_s0.pt
+!/checkpoints/09.2_model_frozen_s0.pt
+!/checkpoints/09.2_last_frozen_s0.pt
+
+# Progress files of the training queue
+/scripts/*.done
+/scripts/*.failed
+
+# Temporary files and editor settings
+*.tmp
+*.part
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+.DS_Store

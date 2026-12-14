@@ -1,0 +1,6 @@
+mode,layers_with_notebooks,trainable,frozen,trainable_pct
+frozen,0,24071,86191872,0.03
+lora,12,318983,86191872,0.37
+lora_per_task,12,1498631,86191872,1.71
+mole_avg,12,1203719,86191872,1.38
+mole,12,1240631,86191872,1.42

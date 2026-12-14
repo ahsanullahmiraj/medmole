@@ -1,0 +1,21 @@
+setup,task_a,task_b,similarity
+MedMoLE v2b,Blood,Derma,0.7899
+MedMoLE v2b,Blood,Organ,0.7249
+MedMoLE v2b,Blood,Path,0.8103
+MedMoLE v2b,Blood,PAD,0.7604
+MedMoLE v2b,Derma,Organ,0.6722
+MedMoLE v2b,Derma,Path,0.8354
+MedMoLE v2b,Derma,PAD,0.8609
+MedMoLE v2b,Organ,Path,0.722
+MedMoLE v2b,Organ,PAD,0.717
+MedMoLE v2b,Path,PAD,0.8288
+MedMoLE v1,Blood,Derma,0.8173
+MedMoLE v1,Blood,Organ,0.8025
+MedMoLE v1,Blood,Path,0.8642
+MedMoLE v1,Blood,PAD,0.7919
+MedMoLE v1,Derma,Organ,0.777
+MedMoLE v1,Derma,Path,0.8543
+MedMoLE v1,Derma,PAD,0.8726
+MedMoLE v1,Organ,Path,0.803
+MedMoLE v1,Organ,PAD,0.7899
+MedMoLE v1,Path,PAD,0.8398

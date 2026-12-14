@@ -1,0 +1,112 @@
+dataset,split,class_id,class_name,count
+bloodmnist,train,0.0,basophil,852
+bloodmnist,train,1.0,eosinophil,2181
+bloodmnist,train,2.0,erythroblast,1085
+bloodmnist,train,3.0,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",2026
+bloodmnist,train,4.0,lymphocyte,849
+bloodmnist,train,5.0,monocyte,993
+bloodmnist,train,6.0,neutrophil,2330
+bloodmnist,train,7.0,platelet,1643
+bloodmnist,val,0.0,basophil,122
+bloodmnist,val,1.0,eosinophil,312
+bloodmnist,val,2.0,erythroblast,155
+bloodmnist,val,3.0,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",290
+bloodmnist,val,4.0,lymphocyte,122
+bloodmnist,val,5.0,monocyte,143
+bloodmnist,val,6.0,neutrophil,333
+bloodmnist,val,7.0,platelet,235
+bloodmnist,test,0.0,basophil,244
+bloodmnist,test,1.0,eosinophil,624
+bloodmnist,test,2.0,erythroblast,311
+bloodmnist,test,3.0,"immature granulocytes(myelocytes, metamyelocytes and promyelocytes)",579
+bloodmnist,test,4.0,lymphocyte,243
+bloodmnist,test,5.0,monocyte,284
+bloodmnist,test,6.0,neutrophil,666
+bloodmnist,test,7.0,platelet,470
+dermamnist,train,0.0,actinic keratoses and intraepithelial carcinoma,228
+dermamnist,train,1.0,basal cell carcinoma,359
+dermamnist,train,2.0,benign keratosis-like lesions,769
+dermamnist,train,3.0,dermatofibroma,80
+dermamnist,train,4.0,melanoma,779
+dermamnist,train,5.0,melanocytic nevi,4693
+dermamnist,train,6.0,vascular lesions,99
+dermamnist,val,0.0,actinic keratoses and intraepithelial carcinoma,33
+dermamnist,val,1.0,basal cell carcinoma,52
+dermamnist,val,2.0,benign keratosis-like lesions,110
+dermamnist,val,3.0,dermatofibroma,12
+dermamnist,val,4.0,melanoma,111
+dermamnist,val,5.0,melanocytic nevi,671
+dermamnist,val,6.0,vascular lesions,14
+dermamnist,test,0.0,actinic keratoses and intraepithelial carcinoma,66
+dermamnist,test,1.0,basal cell carcinoma,103
+dermamnist,test,2.0,benign keratosis-like lesions,220
+dermamnist,test,3.0,dermatofibroma,23
+dermamnist,test,4.0,melanoma,223
+dermamnist,test,5.0,melanocytic nevi,1341
+dermamnist,test,6.0,vascular lesions,29
+organamnist,train,0.0,bladder,1956
+organamnist,train,1.0,femur-left,1390
+organamnist,train,2.0,femur-right,1357
+organamnist,train,3.0,heart,1474
+organamnist,train,4.0,kidney-left,3963
+organamnist,train,5.0,kidney-right,3817
+organamnist,train,6.0,liver,6164
+organamnist,train,7.0,lung-left,3919
+organamnist,train,8.0,lung-right,3929
+organamnist,train,9.0,pancreas,3031
+organamnist,train,10.0,spleen,3561
+organamnist,val,0.0,bladder,321
+organamnist,val,1.0,femur-left,233
+organamnist,val,2.0,femur-right,225
+organamnist,val,3.0,heart,392
+organamnist,val,4.0,kidney-left,568
+organamnist,val,5.0,kidney-right,637
+organamnist,val,6.0,liver,1033
+organamnist,val,7.0,lung-left,1033
+organamnist,val,8.0,lung-right,1009
+organamnist,val,9.0,pancreas,529
+organamnist,val,10.0,spleen,511
+organamnist,test,0.0,bladder,1036
+organamnist,test,1.0,femur-left,784
+organamnist,test,2.0,femur-right,793
+organamnist,test,3.0,heart,785
+organamnist,test,4.0,kidney-left,2064
+organamnist,test,5.0,kidney-right,1965
+organamnist,test,6.0,liver,3285
+organamnist,test,7.0,lung-left,1747
+organamnist,test,8.0,lung-right,1813
+organamnist,test,9.0,pancreas,1622
+organamnist,test,10.0,spleen,1884
+pathmnist,train,0.0,adipose,9366
+pathmnist,train,1.0,background,9509
+pathmnist,train,2.0,debris,10360
+pathmnist,train,3.0,lymphocytes,10401
+pathmnist,train,4.0,mucus,8006
+pathmnist,train,5.0,smooth muscle,12182
+pathmnist,train,6.0,normal colon mucosa,7886
+pathmnist,train,7.0,cancer-associated stroma,9401
+pathmnist,train,8.0,colorectal adenocarcinoma epithelium,12885
+pathmnist,val,0.0,adipose,1041
+pathmnist,val,1.0,background,1057
+pathmnist,val,2.0,debris,1152
+pathmnist,val,3.0,lymphocytes,1156
+pathmnist,val,4.0,mucus,890
+pathmnist,val,5.0,smooth muscle,1354
+pathmnist,val,6.0,normal colon mucosa,877
+pathmnist,val,7.0,cancer-associated stroma,1045
+pathmnist,val,8.0,colorectal adenocarcinoma epithelium,1432
+pathmnist,test,0.0,adipose,1338
+pathmnist,test,1.0,background,847
+pathmnist,test,2.0,debris,339
+pathmnist,test,3.0,lymphocytes,634
+pathmnist,test,4.0,mucus,1035
+pathmnist,test,5.0,smooth muscle,592
+pathmnist,test,6.0,normal colon mucosa,741
+pathmnist,test,7.0,cancer-associated stroma,421
+pathmnist,test,8.0,colorectal adenocarcinoma epithelium,1233
+pad_ufes20,all,,BCC,845
+pad_ufes20,all,,ACK,730
+pad_ufes20,all,,NEV,244
+pad_ufes20,all,,SEK,235
+pad_ufes20,all,,SCC,192
+pad_ufes20,all,,MEL,52

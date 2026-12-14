@@ -1,0 +1,14 @@
+# One command per line, run top to bottom by 09_queue_extra.sh.
+python 09_train.py --mode mole --balance 0 --route image --head_init random --epochs 30 --resume
+python 09_train.py --mode lora --rank 32 --seed 1 --epochs 30 --resume
+python 09_train.py --mode lora --rank 32 --seed 2 --epochs 30 --resume
+python 09_train.py --backbone imagenet --mode frozen --epochs 30 --resume
+python 09_train.py --backbone imagenet --mode mole --balance 0 --route image --epochs 30 --resume
+python 10_router_analysis.py --run mole_e4_r8_routeimage_b0_randhead_s0
+python 10_router_analysis.py --run mole_e4_r8_routeimage_b0_imnet_randhead_s0
+python 11_test_eval.py
+python 12_figures.py
+python 09_train.py --backbone imagenet --mode mole --balance 0 --route image --seed 1 --epochs 30 --resume
+python 09_train.py --backbone imagenet --mode mole --balance 0 --route image --seed 2 --epochs 30 --resume
+python 11_test_eval.py --only imnet
+python 12_figures.py --checkpoint last

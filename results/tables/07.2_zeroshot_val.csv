@@ -1,0 +1,6 @@
+task,accuracy,macro_f1,step02_accuracy
+bloodmnist,0.1939,0.0911,0.226
+dermamnist,0.3589,0.1804,0.402
+organamnist,0.3731,0.2937,0.324
+pathmnist,0.5358,0.4947,0.5
+pad_ufes20,0.4391,0.335,

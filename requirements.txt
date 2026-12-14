@@ -1,0 +1,18 @@
+# Tested with Python 3.12. Install PyTorch first. With an NVIDIA GPU (CUDA 12.4):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# Without a GPU (enough for the demo):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cpu
+torch==2.6.0
+torchvision==0.21.0
+open_clip_torch==3.3.0
+timm==1.0.30
+transformers==5.19.0
+huggingface_hub==1.33.0
+medmnist==3.0.2
+numpy==2.5.3
+pandas==3.0.6
+scikit-learn==1.9.1
+matplotlib==3.11.2
+networkx==3.6.1
+pillow==12.3.0
+gradio==6.30.0

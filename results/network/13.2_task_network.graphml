@@ -1,0 +1,98 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d7" for="edge" attr.name="weight_v1" attr.type="double" />
+  <key id="d6" for="edge" attr.name="excess" attr.type="double" />
+  <key id="d5" for="edge" attr.name="weight" attr.type="double" />
+  <key id="d4" for="node" attr.name="community" attr.type="long" />
+  <key id="d3" for="node" attr.name="test_f1" attr.type="double" />
+  <key id="d2" for="node" attr.name="train_images" attr.type="long" />
+  <key id="d1" for="node" attr.name="modality" attr.type="string" />
+  <key id="d0" for="node" attr.name="label" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="Blood">
+      <data key="d0">Blood</data>
+      <data key="d1">microscopy</data>
+      <data key="d2">11959</data>
+      <data key="d3">0.9905</data>
+      <data key="d4">0</data>
+    </node>
+    <node id="Derma">
+      <data key="d0">Derma</data>
+      <data key="d1">dermatoscopy</data>
+      <data key="d2">7007</data>
+      <data key="d3">0.7886</data>
+      <data key="d4">0</data>
+    </node>
+    <node id="Organ">
+      <data key="d0">Organ</data>
+      <data key="d1">CT</data>
+      <data key="d2">34561</data>
+      <data key="d3">0.9607</data>
+      <data key="d4">1</data>
+    </node>
+    <node id="Path">
+      <data key="d0">Path</data>
+      <data key="d1">histology</data>
+      <data key="d2">89996</data>
+      <data key="d3">0.95</data>
+      <data key="d4">0</data>
+    </node>
+    <node id="PAD">
+      <data key="d0">PAD</data>
+      <data key="d1">smartphone photo + note</data>
+      <data key="d2">1608</data>
+      <data key="d3">0.6381</data>
+      <data key="d4">0</data>
+    </node>
+    <edge source="Blood" target="Derma">
+      <data key="d5">0.7899</data>
+      <data key="d6">0.0177</data>
+      <data key="d7">0.8173</data>
+    </edge>
+    <edge source="Blood" target="Organ">
+      <data key="d5">0.7249</data>
+      <data key="d6">-0.0473</data>
+      <data key="d7">0.8025</data>
+    </edge>
+    <edge source="Blood" target="Path">
+      <data key="d5">0.8103</data>
+      <data key="d6">0.0381</data>
+      <data key="d7">0.8642</data>
+    </edge>
+    <edge source="Blood" target="PAD">
+      <data key="d5">0.7604</data>
+      <data key="d6">-0.0118</data>
+      <data key="d7">0.7919</data>
+    </edge>
+    <edge source="Derma" target="Organ">
+      <data key="d5">0.6722</data>
+      <data key="d6">-0.1</data>
+      <data key="d7">0.777</data>
+    </edge>
+    <edge source="Derma" target="Path">
+      <data key="d5">0.8354</data>
+      <data key="d6">0.0632</data>
+      <data key="d7">0.8543</data>
+    </edge>
+    <edge source="Derma" target="PAD">
+      <data key="d5">0.8609</data>
+      <data key="d6">0.0887</data>
+      <data key="d7">0.8726</data>
+    </edge>
+    <edge source="Organ" target="Path">
+      <data key="d5">0.722</data>
+      <data key="d6">-0.0502</data>
+      <data key="d7">0.803</data>
+    </edge>
+    <edge source="Organ" target="PAD">
+      <data key="d5">0.717</data>
+      <data key="d6">-0.0551</data>
+      <data key="d7">0.7899</data>
+    </edge>
+    <edge source="Path" target="PAD">
+      <data key="d5">0.8288</data>
+      <data key="d6">0.0566</data>
+      <data key="d7">0.8398</data>
+    </edge>
+  </graph>
+</graphml>

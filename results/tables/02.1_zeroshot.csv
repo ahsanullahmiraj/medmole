@@ -1,0 +1,5 @@
+task,n_images,accuracy,macro_f1,random_guess,always_majority
+bloodmnist,1000,0.226,0.1584,0.125,0.199
+dermamnist,1000,0.402,0.1847,0.1429,0.668
+organamnist,1000,0.324,0.2378,0.0909,0.168
+pathmnist,1000,0.5,0.4246,0.1111,0.133

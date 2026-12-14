@@ -1,0 +1,42 @@
+task,class_id,class_name,descriptions
+bloodmnist,0,basophil,a microscopy image of a basophil blood cell | a peripheral blood smear showing a basophil | a stained blood cell: basophil
+bloodmnist,1,eosinophil,a microscopy image of a eosinophil blood cell | a peripheral blood smear showing a eosinophil | a stained blood cell: eosinophil
+bloodmnist,2,erythroblast,a microscopy image of a erythroblast blood cell | a peripheral blood smear showing a erythroblast | a stained blood cell: erythroblast
+bloodmnist,3,immature granulocytes,a microscopy image of a immature granulocytes blood cell | a peripheral blood smear showing a immature granulocytes | a stained blood cell: immature granulocytes
+bloodmnist,4,lymphocyte,a microscopy image of a lymphocyte blood cell | a peripheral blood smear showing a lymphocyte | a stained blood cell: lymphocyte
+bloodmnist,5,monocyte,a microscopy image of a monocyte blood cell | a peripheral blood smear showing a monocyte | a stained blood cell: monocyte
+bloodmnist,6,neutrophil,a microscopy image of a neutrophil blood cell | a peripheral blood smear showing a neutrophil | a stained blood cell: neutrophil
+bloodmnist,7,platelet,a microscopy image of a platelet blood cell | a peripheral blood smear showing a platelet | a stained blood cell: platelet
+dermamnist,0,actinic keratoses and intraepithelial carcinoma,a dermatoscopy image of actinic keratoses and intraepithelial carcinoma | a dermoscopic image of a skin lesion: actinic keratoses and intraepithelial carcinoma | actinic keratoses and intraepithelial carcinoma seen under a dermatoscope
+dermamnist,1,basal cell carcinoma,a dermatoscopy image of basal cell carcinoma | a dermoscopic image of a skin lesion: basal cell carcinoma | basal cell carcinoma seen under a dermatoscope
+dermamnist,2,benign keratosis-like lesions,a dermatoscopy image of benign keratosis-like lesions | a dermoscopic image of a skin lesion: benign keratosis-like lesions | benign keratosis-like lesions seen under a dermatoscope
+dermamnist,3,dermatofibroma,a dermatoscopy image of dermatofibroma | a dermoscopic image of a skin lesion: dermatofibroma | dermatofibroma seen under a dermatoscope
+dermamnist,4,melanoma,a dermatoscopy image of melanoma | a dermoscopic image of a skin lesion: melanoma | melanoma seen under a dermatoscope
+dermamnist,5,melanocytic nevi,a dermatoscopy image of melanocytic nevi | a dermoscopic image of a skin lesion: melanocytic nevi | melanocytic nevi seen under a dermatoscope
+dermamnist,6,vascular lesions,a dermatoscopy image of vascular lesions | a dermoscopic image of a skin lesion: vascular lesions | vascular lesions seen under a dermatoscope
+organamnist,0,bladder,an abdominal CT scan showing the bladder | an axial CT slice of the bladder | a computed tomography image of the bladder
+organamnist,1,left femur,an abdominal CT scan showing the left femur | an axial CT slice of the left femur | a computed tomography image of the left femur
+organamnist,2,right femur,an abdominal CT scan showing the right femur | an axial CT slice of the right femur | a computed tomography image of the right femur
+organamnist,3,heart,an abdominal CT scan showing the heart | an axial CT slice of the heart | a computed tomography image of the heart
+organamnist,4,left kidney,an abdominal CT scan showing the left kidney | an axial CT slice of the left kidney | a computed tomography image of the left kidney
+organamnist,5,right kidney,an abdominal CT scan showing the right kidney | an axial CT slice of the right kidney | a computed tomography image of the right kidney
+organamnist,6,liver,an abdominal CT scan showing the liver | an axial CT slice of the liver | a computed tomography image of the liver
+organamnist,7,left lung,an abdominal CT scan showing the left lung | an axial CT slice of the left lung | a computed tomography image of the left lung
+organamnist,8,right lung,an abdominal CT scan showing the right lung | an axial CT slice of the right lung | a computed tomography image of the right lung
+organamnist,9,pancreas,an abdominal CT scan showing the pancreas | an axial CT slice of the pancreas | a computed tomography image of the pancreas
+organamnist,10,spleen,an abdominal CT scan showing the spleen | an axial CT slice of the spleen | a computed tomography image of the spleen
+pathmnist,0,adipose,a histopathology image of adipose | an H&E stained colorectal tissue patch showing adipose | a microscopy image of colorectal tissue: adipose
+pathmnist,1,background,a histopathology image of background | an H&E stained colorectal tissue patch showing background | a microscopy image of colorectal tissue: background
+pathmnist,2,debris,a histopathology image of debris | an H&E stained colorectal tissue patch showing debris | a microscopy image of colorectal tissue: debris
+pathmnist,3,lymphocytes,a histopathology image of lymphocytes | an H&E stained colorectal tissue patch showing lymphocytes | a microscopy image of colorectal tissue: lymphocytes
+pathmnist,4,mucus,a histopathology image of mucus | an H&E stained colorectal tissue patch showing mucus | a microscopy image of colorectal tissue: mucus
+pathmnist,5,smooth muscle,a histopathology image of smooth muscle | an H&E stained colorectal tissue patch showing smooth muscle | a microscopy image of colorectal tissue: smooth muscle
+pathmnist,6,normal colon mucosa,a histopathology image of normal colon mucosa | an H&E stained colorectal tissue patch showing normal colon mucosa | a microscopy image of colorectal tissue: normal colon mucosa
+pathmnist,7,cancer-associated stroma,a histopathology image of cancer-associated stroma | an H&E stained colorectal tissue patch showing cancer-associated stroma | a microscopy image of colorectal tissue: cancer-associated stroma
+pathmnist,8,colorectal adenocarcinoma epithelium,a histopathology image of colorectal adenocarcinoma epithelium | an H&E stained colorectal tissue patch showing colorectal adenocarcinoma epithelium | a microscopy image of colorectal tissue: colorectal adenocarcinoma epithelium
+pad_ufes20,0,actinic keratosis,a clinical photo of a skin lesion: actinic keratosis | a smartphone photo of actinic keratosis on the skin | a close-up photo of actinic keratosis
+pad_ufes20,1,basal cell carcinoma,a clinical photo of a skin lesion: basal cell carcinoma | a smartphone photo of basal cell carcinoma on the skin | a close-up photo of basal cell carcinoma
+pad_ufes20,2,melanoma,a clinical photo of a skin lesion: melanoma | a smartphone photo of melanoma on the skin | a close-up photo of melanoma
+pad_ufes20,3,melanocytic nevus,a clinical photo of a skin lesion: melanocytic nevus | a smartphone photo of melanocytic nevus on the skin | a close-up photo of melanocytic nevus
+pad_ufes20,4,squamous cell carcinoma,a clinical photo of a skin lesion: squamous cell carcinoma | a smartphone photo of squamous cell carcinoma on the skin | a close-up photo of squamous cell carcinoma
+pad_ufes20,5,seborrheic keratosis,a clinical photo of a skin lesion: seborrheic keratosis | a smartphone photo of seborrheic keratosis on the skin | a close-up photo of seborrheic keratosis

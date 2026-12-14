@@ -1,0 +1,8 @@
+diagnostic,train,val,test
+ACK,511,73,146
+BCC,591,85,169
+MEL,36,5,11
+NEV,171,24,49
+SCC,135,19,38
+SEK,164,24,47
+total,1608,230,460

@@ -1,0 +1,13 @@
+task,split,images,image_shape,gb
+bloodmnist,train,11959,224x224x3,1.8
+bloodmnist,val,1712,224x224x3,0.26
+bloodmnist,test,3421,224x224x3,0.51
+dermamnist,train,7007,224x224x3,1.05
+dermamnist,val,1003,224x224x3,0.15
+dermamnist,test,2005,224x224x3,0.3
+organamnist,train,34561,224x224,1.73
+organamnist,val,6491,224x224,0.33
+organamnist,test,17778,224x224,0.89
+pathmnist,train,89996,224x224x3,13.55
+pathmnist,val,10004,224x224x3,1.51
+pathmnist,test,7180,224x224x3,1.08
